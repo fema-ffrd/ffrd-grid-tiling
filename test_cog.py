@@ -7,7 +7,7 @@ import rasterio
 from rasterio.transform import from_origin
 from rasterio.crs import CRS
 
-# --- Your target CRS WKT (US survey foot) ---
+# --- Your target CRS WKT (international foot) ---
 WKT = r'''PROJCS["USA_Contiguous_Albers_Equal_Area_Conic_USGS_version",
 GEOGCS["GCS_North_American_1983",
 DATUM["D_North_American_1983",
